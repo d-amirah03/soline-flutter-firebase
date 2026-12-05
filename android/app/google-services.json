@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "948735392466",
+    "project_id": "soline-app-5b55c",
+    "storage_bucket": "soline-app-5b55c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:948735392466:android:2efeb01033ff2700738b0b",
+        "android_client_info": {
+          "package_name": "com.example.soline_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpkG_rzb_7sSfXQpQLfy4-thIlu5v_W7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
